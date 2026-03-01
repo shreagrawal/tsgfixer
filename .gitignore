@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.env
+config.json
+*.tsgfixer.bak
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Misc
+*.log
+.DS_Store
+Thumbs.db
+
+# Auth cache
+~/.tsgfixer_token_cache.json
+
+# Temp clones
+tsgfixer_*/
