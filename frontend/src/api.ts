@@ -1,7 +1,7 @@
 import axios from "axios";
 import type { Config, Guidelines, RunResult, ProgressEvent } from "./types";
 
-const BASE = "http://localhost:8000";
+const BASE = "http://localhost:8001";
 const api = axios.create({ baseURL: BASE });
 
 // ─── Config ───────────────────────────────────────────────────────────────────
